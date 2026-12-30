@@ -1,24 +1,19 @@
 // Chronological order: the coaster stops at each entry in sequence.
 export const experience = [
   {
-    company: 'Evertz Microsystems',
-    role: 'Software Development Intern',
-    period: 'Aug 2025 - Sept 2025',
-    location: 'Burlington, Ontario',
-    summary: 'Created scripts and developed a production level full-stack application',
-    highlights: [
-      'Built a full-stack application, automating manual RMA entry, saving the company over $10,000 to date.',
-      'Upgraded and tested software on over $500,000 of equipment through scripted, fleet-wide rollouts.',
-      'Wrote detailed ECOs for each of 200+ devices, creating a traceable engineering change record.',
-      'Invited to EYESGC (Evertz Young Engineers Society Golf Club) for exemplary work.',
-    ],
+    company: 'Jeeves',
+    role: 'AI Product Engineer Intern',
+    period: 'Jan 2027 - Apr 2027',
+    location: 'Miami, Florida',
+    summary: 'Built AI-native tools that turn customer feedback and internal data into action for the product team.',
+    highlights: [],
     color: '#e76f51',
   },
   {
     company: 'Mercor',
     role: 'Software & AI Data Reviewer',
     period: 'Nov 2026 - Present',
-    location: 'San Fransico Bay Area',
+    location: 'San Fransico Bay Area, California',
     summary: 'Reviewed Software & AI data to train upcoming AI models.',
     highlights: [
       'Reviewed written submissions in the software and AI domain against project guidelines.',
